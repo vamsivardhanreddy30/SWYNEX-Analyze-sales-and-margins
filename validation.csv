@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,True,True,PASS,is_valid returned True
+T02,Missing price,False,False,PASS,is_valid returned False
+T03,Negative quantity,False,False,PASS,is_valid returned False

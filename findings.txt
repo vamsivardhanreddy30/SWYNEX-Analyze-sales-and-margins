@@ -1,0 +1,4 @@
+Highest sales: 2026-03 - 150,400.00
+Lowest sales: 2026-01 - 122,380.00
+Highest profit category: Home - 68,606.18
+Overall gross margin: 34.99%
